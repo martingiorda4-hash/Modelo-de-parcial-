@@ -1,0 +1,28 @@
+﻿@model Practica_parcial1.Models.Especie
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<div class="row justify-content-center mt-4">
+    <div class="col-md-6">
+        <div class="card shadow-sm border-primary">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">Detalles especie</h5>
+            </div>
+            <div class="card-body">
+                <p class="text-muted fw-bold">Información de la especie</p>
+                <hr />
+                <dl class="row">
+                    <dt class="col-sm-4"> @Html.DisplayNameFor(model => model.Id)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.Id)</dd>
+                    <dt class="col-sm-4"> @Html.DisplayNameFor(model => model.Nombre)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.Nombre)</dd>
+                </dl>
+                <a class="btn btn-warning" asp-action="Edit" asp-route-id="@Model?.Id">Editar</a>
+                <a class="btn btn-secondary ms-2" asp-action="Index">Volver</a>
+
+            </div>
+        </div>
+    </div>
+</div>
